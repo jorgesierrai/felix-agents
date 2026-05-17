@@ -1,0 +1,362 @@
+[
+  {
+    "ticket_id": "TKT-H001",
+    "customer_id": "CUST-001",
+    "transaction_id": "TX-H001",
+    "created_at": "2026-04-28T10:30:00Z",
+    "subject": "¿Ya llegó mi envío?",
+    "resolution_note": "Transaction completed naturally after 60 min. Agent informed customer of cash pickup availability at Elektra.",
+    "days_ago": 17
+  },
+  {
+    "ticket_id": "TKT-H002",
+    "customer_id": "CUST-001",
+    "transaction_id": null,
+    "created_at": "2026-04-10T14:00:00Z",
+    "subject": "¿Por qué me cobran comisión?",
+    "resolution_note": "Agent explained fee schedule per SOP-3.2. Customer satisfied after seeing fee breakdown.",
+    "days_ago": 35
+  },
+  {
+    "ticket_id": "TKT-H003",
+    "customer_id": "CUST-001",
+    "transaction_id": null,
+    "created_at": "2026-03-15T09:00:00Z",
+    "subject": "Cambio de beneficiario",
+    "resolution_note": "Customer requested new recipient bank details. Agent updated records. Resolved in one contact.",
+    "days_ago": 61
+  },
+  {
+    "ticket_id": "TKT-H004",
+    "customer_id": "CUST-002",
+    "transaction_id": null,
+    "created_at": "2026-05-01T11:00:00Z",
+    "subject": "¿Cuál es el horario de cobro en BAC?",
+    "resolution_note": "Customer asked about partner business hours. Agent provided partner schedule and confirmed availability.",
+    "days_ago": 14
+  },
+  {
+    "ticket_id": "TKT-H005",
+    "customer_id": "CUST-002",
+    "transaction_id": null,
+    "created_at": "2026-04-05T15:00:00Z",
+    "subject": "No puedo ingresar a la app",
+    "resolution_note": "Customer reported login issue. Password reset resolved the issue. Account verified as secure.",
+    "days_ago": 40
+  },
+  {
+    "ticket_id": "TKT-H006",
+    "customer_id": "CUST-003",
+    "transaction_id": null,
+    "created_at": "2026-05-05T10:00:00Z",
+    "subject": "Confirmación de envío recibida tarde",
+    "resolution_note": "Customer received confirmation email 2 hours after settlement. Agent confirmed transaction was settled correctly. Email delay was on provider side.",
+    "days_ago": 10
+  },
+  {
+    "ticket_id": "TKT-H007",
+    "customer_id": "CUST-003",
+    "transaction_id": null,
+    "created_at": "2026-04-20T16:00:00Z",
+    "subject": "¿Puedo cancelar un envío en curso?",
+    "resolution_note": "Customer asked about cancellation policy. Transaction was already settled so cancellation not possible. Agent explained the timeline and policy.",
+    "days_ago": 25
+  },
+  {
+    "ticket_id": "TKT-H008",
+    "customer_id": "CUST-004",
+    "transaction_id": null,
+    "created_at": "2026-05-01T09:00:00Z",
+    "subject": "¿Hay límite de cuánto puedo enviar?",
+    "resolution_note": "Customer asked about sending limits. Agent explained daily and monthly limits based on KYC tier.",
+    "days_ago": 14
+  },
+  {
+    "ticket_id": "TKT-H009",
+    "customer_id": "CUST-005",
+    "transaction_id": null,
+    "created_at": "2026-04-25T14:00:00Z",
+    "subject": "Reembolso recibido tarde",
+    "resolution_note": "Customer reported refund from a returned transaction took 6 business days. Agent confirmed it was within the 5-7 day window. Offered apology for inconvenience.",
+    "days_ago": 20
+  },
+  {
+    "ticket_id": "TKT-H010",
+    "customer_id": "CUST-005",
+    "transaction_id": null,
+    "created_at": "2026-03-30T10:00:00Z",
+    "subject": "¿Cómo actualizo mi dirección?",
+    "resolution_note": "Customer needed to update address on file. Agent guided through app settings. Customer completed update.",
+    "days_ago": 46
+  },
+  {
+    "ticket_id": "TKT-H011",
+    "customer_id": "CUST-006",
+    "transaction_id": null,
+    "created_at": "2026-05-08T13:00:00Z",
+    "subject": "Pix não chegou no prazo",
+    "resolution_note": "Pix transfer was delayed by 15 minutes due to high volume on Pix network. Agent informed customer and transaction settled shortly after.",
+    "days_ago": 7
+  },
+  {
+    "ticket_id": "TKT-H012",
+    "customer_id": "CUST-006",
+    "transaction_id": null,
+    "created_at": "2026-04-15T11:00:00Z",
+    "subject": "Taxa de câmbio diferente",
+    "resolution_note": "Customer noticed rate difference between quotation and settlement. Agent explained locked-rate mechanism per SOP-3.1. Customer understood.",
+    "days_ago": 30
+  },
+  {
+    "ticket_id": "TKT-H013",
+    "customer_id": "CUST-007",
+    "transaction_id": "TX-H002",
+    "created_at": "2026-04-20T16:00:00Z",
+    "subject": "Envío demorado a BBVA México",
+    "resolution_note": "Bank deposit was delayed by 3 hours due to BBVA maintenance window. Transaction settled successfully. Customer informed of expected resolution per SOP-2.2.",
+    "days_ago": 25
+  },
+  {
+    "ticket_id": "TKT-H014",
+    "customer_id": "CUST-007",
+    "transaction_id": null,
+    "created_at": "2026-04-01T10:00:00Z",
+    "subject": "¿Cómo agrego un beneficiario nuevo?",
+    "resolution_note": "Customer needed to add a new recipient. Agent guided through app. Recipient added successfully.",
+    "days_ago": 44
+  },
+  {
+    "ticket_id": "TKT-H015",
+    "customer_id": "CUST-007",
+    "transaction_id": null,
+    "created_at": "2026-03-20T09:00:00Z",
+    "subject": "Quiero subir mi límite de envío",
+    "resolution_note": "Customer requested higher transaction limits. Agent explained KYC upgrade path. Customer submitted additional documents.",
+    "days_ago": 56
+  },
+  {
+    "ticket_id": "TKT-H016",
+    "customer_id": "CUST-007",
+    "transaction_id": null,
+    "created_at": "2026-05-14T09:00:00Z",
+    "subject": "¿Dónde está mi envío de ayer?",
+    "resolution_note": "First contact for TKT-G022's underlying transaction. Agent provided status update. Transaction still pending at time of resolution.",
+    "days_ago": 1
+  },
+  {
+    "ticket_id": "TKT-H017",
+    "customer_id": "CUST-007",
+    "transaction_id": "TX-G022",
+    "created_at": "2026-05-15T09:00:00Z",
+    "subject": "Segundo mensaje sobre envío pendiente",
+    "resolution_note": "Second contact on same transaction. Agent re-confirmed pending status and escalated to partner monitoring. No resolution yet.",
+    "days_ago": 0
+  },
+  {
+    "ticket_id": "TKT-H018",
+    "customer_id": "CUST-007",
+    "transaction_id": "TX-G022",
+    "created_at": "2026-05-15T11:00:00Z",
+    "subject": "Tercer mensaje — sigue sin resolverse",
+    "resolution_note": "Third contact. Customer escalated tone. Agent acknowledged frustration and opened partner escalation ticket. Awaiting partner response.",
+    "days_ago": 0
+  },
+  {
+    "ticket_id": "TKT-H019",
+    "customer_id": "CUST-008",
+    "transaction_id": null,
+    "created_at": "2026-05-01T12:00:00Z",
+    "subject": "¿Cuándo puede cobrar mi familiar en Honduras?",
+    "resolution_note": "Customer asked about cash pickup hours at Banco Atlántida in Honduras. Agent provided partner schedule. Resolved in one contact.",
+    "days_ago": 14
+  },
+  {
+    "ticket_id": "TKT-H020",
+    "customer_id": "CUST-008",
+    "transaction_id": null,
+    "created_at": "2026-04-10T14:00:00Z",
+    "subject": "Error al ingresar a la app",
+    "resolution_note": "Authentication issue resolved with password reset. Agent verified account security.",
+    "days_ago": 35
+  },
+  {
+    "ticket_id": "TKT-H021",
+    "customer_id": "CUST-009",
+    "transaction_id": null,
+    "created_at": "2026-05-10T10:00:00Z",
+    "subject": "Solicitud de verificación de identidad",
+    "resolution_note": "First KYC document request sent to customer. Customer uploaded passport. Pending review.",
+    "days_ago": 5
+  },
+  {
+    "ticket_id": "TKT-H022",
+    "customer_id": "CUST-009",
+    "transaction_id": null,
+    "created_at": "2026-05-12T11:00:00Z",
+    "subject": "¿Por qué siguen pidiendo documentos?",
+    "resolution_note": "Customer frustrated with second KYC request. Agent explained that address mismatch flagged by system required additional proof. Customer indicated they will resend.",
+    "days_ago": 3
+  },
+  {
+    "ticket_id": "TKT-H023",
+    "customer_id": "CUST-010",
+    "transaction_id": "TX-H003",
+    "created_at": "2026-05-14T22:30:00Z",
+    "subject": "Confirmación de envío de $1,800",
+    "resolution_note": "Customer requested confirmation of settled transaction TX-H003. Agent confirmed settlement. No issues.",
+    "days_ago": 0
+  },
+  {
+    "ticket_id": "TKT-H024",
+    "customer_id": "CUST-010",
+    "transaction_id": "TX-H004",
+    "created_at": "2026-05-15T00:30:00Z",
+    "subject": "¿Ya procesaron mi segundo envío?",
+    "resolution_note": "Customer confirmed TX-H004 settlement. Agent confirmed. Second $1,800 transaction settled.",
+    "days_ago": 0
+  },
+  {
+    "ticket_id": "TKT-H025",
+    "customer_id": "CUST-010",
+    "transaction_id": "TX-H005",
+    "created_at": "2026-05-15T02:30:00Z",
+    "subject": "Tercer envío del día",
+    "resolution_note": "Customer confirmed TX-H005 settlement. Third $1,800 transaction in one day. Flagged for manual review per velocity monitoring.",
+    "days_ago": 0
+  },
+  {
+    "ticket_id": "TKT-H026",
+    "customer_id": "CUST-010",
+    "transaction_id": "TX-G023",
+    "created_at": "2026-05-15T08:00:00Z",
+    "subject": "Cuarto envío, pregunta sobre divisiones",
+    "resolution_note": "Customer sent message about splitting $9,000 into smaller parts. Flagged as potential structuring signal. Escalated to AML team.",
+    "days_ago": 0
+  },
+  {
+    "ticket_id": "TKT-H027",
+    "customer_id": "CUST-001",
+    "transaction_id": null,
+    "created_at": "2026-05-01T10:00:00Z",
+    "subject": "Consulta sobre envío programado",
+    "resolution_note": "Customer asked about scheduling future transfers. Agent explained the feature and confirmed it's available in the app.",
+    "days_ago": 14
+  },
+  {
+    "ticket_id": "TKT-H028",
+    "customer_id": "CUST-001",
+    "transaction_id": null,
+    "created_at": "2026-04-18T14:00:00Z",
+    "subject": "¿Cómo obtengo comprobante de envío?",
+    "resolution_note": "Customer needed transaction receipt for immigration paperwork. Agent sent PDF receipt by email.",
+    "days_ago": 27
+  },
+  {
+    "ticket_id": "TKT-H029",
+    "customer_id": "CUST-003",
+    "transaction_id": null,
+    "created_at": "2026-05-03T09:00:00Z",
+    "subject": "Pregunta sobre envío a cuenta Nequi",
+    "resolution_note": "Customer asked if Nequi wallet transfers are instant. Agent confirmed yes per SOP-2.1. Customer satisfied.",
+    "days_ago": 12
+  },
+  {
+    "ticket_id": "TKT-H030",
+    "customer_id": "CUST-005",
+    "transaction_id": null,
+    "created_at": "2026-05-07T11:00:00Z",
+    "subject": "Tasa de cambio muy baja hoy",
+    "resolution_note": "Customer complained about FX rate. Agent explained market movement and locked-rate policy per SOP-3.1.",
+    "days_ago": 8
+  },
+  {
+    "ticket_id": "TKT-H031",
+    "customer_id": "CUST-006",
+    "transaction_id": null,
+    "created_at": "2026-05-12T10:00:00Z",
+    "subject": "Como atualizar dados bancários",
+    "resolution_note": "Customer updated bank recipient information in app. Agent confirmed changes were saved correctly.",
+    "days_ago": 3
+  },
+  {
+    "ticket_id": "TKT-H032",
+    "customer_id": "CUST-007",
+    "transaction_id": null,
+    "created_at": "2026-04-28T15:00:00Z",
+    "subject": "Retraso en notificación de entrega",
+    "resolution_note": "Push notification delayed by 30 minutes after settlement. Customer received funds on time. Agent confirmed and apologized for notification delay.",
+    "days_ago": 17
+  },
+  {
+    "ticket_id": "TKT-H033",
+    "customer_id": "CUST-004",
+    "transaction_id": null,
+    "created_at": "2026-04-15T12:00:00Z",
+    "subject": "¿Hay promos para nuevos usuarios?",
+    "resolution_note": "Customer asked about promotional rates. Agent shared current promotion and eligibility criteria.",
+    "days_ago": 30
+  },
+  {
+    "ticket_id": "TKT-H034",
+    "customer_id": "CUST-008",
+    "transaction_id": null,
+    "created_at": "2026-04-25T13:00:00Z",
+    "subject": "¿Cómo funciona el retiro en efectivo?",
+    "resolution_note": "Customer new to cash pickup. Agent explained the process, required ID at pickup, and partner locations.",
+    "days_ago": 20
+  },
+  {
+    "ticket_id": "TKT-H035",
+    "customer_id": "CUST-009",
+    "transaction_id": null,
+    "created_at": "2026-05-01T09:00:00Z",
+    "subject": "Primera transacción, necesito ayuda",
+    "resolution_note": "New customer completed first transaction successfully. Agent guided through the process.",
+    "days_ago": 14
+  },
+  {
+    "ticket_id": "TKT-H036",
+    "customer_id": "CUST-002",
+    "transaction_id": null,
+    "created_at": "2026-04-12T10:00:00Z",
+    "subject": "¿Puedo enviar desde cualquier estado de EEUU?",
+    "resolution_note": "Customer confirmed Felix is available in all 50 US states. Agent confirmed availability.",
+    "days_ago": 33
+  },
+  {
+    "ticket_id": "TKT-H037",
+    "customer_id": "CUST-010",
+    "transaction_id": null,
+    "created_at": "2026-05-13T09:00:00Z",
+    "subject": "¿Cuál es el límite diario?",
+    "resolution_note": "Customer asked about daily limits. Agent explained limits per KYC tier. Customer noted they may need higher limits.",
+    "days_ago": 2
+  },
+  {
+    "ticket_id": "TKT-H038",
+    "customer_id": "CUST-010",
+    "transaction_id": "TX-G025",
+    "created_at": "2026-05-15T04:30:00Z",
+    "subject": "Cuarto envío de $1,800 procesado",
+    "resolution_note": "Customer confirmed TX-G025. Fourth $1,800 transaction in under 24h. Pattern flagged by velocity monitoring system.",
+    "days_ago": 0
+  },
+  {
+    "ticket_id": "TKT-H039",
+    "customer_id": "CUST-003",
+    "transaction_id": null,
+    "created_at": "2026-04-30T14:00:00Z",
+    "subject": "Consulta sobre consignación bancaria",
+    "resolution_note": "Customer asked about bank deposit timeline in Colombia. Agent explained 1-24 hour window per SOP-2.1.",
+    "days_ago": 15
+  },
+  {
+    "ticket_id": "TKT-H040",
+    "customer_id": "CUST-005",
+    "transaction_id": null,
+    "created_at": "2026-05-11T10:00:00Z",
+    "subject": "Error al realizar pago con tarjeta",
+    "resolution_note": "Customer's payment card was declined. Agent guided to try an alternative card or ACH bank transfer. Transaction completed with new payment method.",
+    "days_ago": 4
+  }
+]

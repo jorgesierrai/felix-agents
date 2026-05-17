@@ -1,0 +1,46 @@
+{
+  "ticket_id": "TKT-G017",
+  "timestamp": "2026-05-17T02:28:15.371131+00:00",
+  "classification": {
+    "category": "refund_200_to_1000",
+    "blast_zone": "YELLOW",
+    "confidence": 0.95,
+    "reasoning": "The customer is requesting a refund for $450, which is between $200 and $1000."
+  },
+  "draft": "Estimada Josefina,\n\nGracias por contactarnos. Entiendo que necesita un reembolso completo para la transacción TX-G017. Hemos confirmado que su transacción ha sido devuelta por el banco.\n\nHemos iniciado el proceso para gestionar su reembolso. Para transacciones de este monto, su solicitud requiere una aprobación interna de un supervisor. Le informaremos tan pronto como tengamos una actualización sobre el estado de su reembolso. \n\nAgradecemos su paciencia mientras completamos este paso. ¿Tiene alguna otra pregunta por el momento?",
+  "citations": [
+    {
+      "section_id": "SOP-4.2",
+      "title": "Refund handling — $200 to $1,000",
+      "excerpt": "Establish a two-step approval process for refunds in the $200–$1,000 range that requires supervisor sign-off before the refund is initiated, while keeping the customer informed and not leaving them in silence.",
+      "policy_zone": "YELLOW"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "usted",
+      "applied_locale": "es-MX"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 21959
+    }
+  ],
+  "recommend_human_review": true,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 2913,
+    "latency_ms_total": 24873
+  }
+}

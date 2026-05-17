@@ -1,0 +1,46 @@
+{
+  "ticket_id": "TKT-G001",
+  "timestamp": "2026-05-17T02:21:47.927219+00:00",
+  "classification": {
+    "category": "status_inquiry",
+    "blast_zone": "GREEN",
+    "confidence": 0.95,
+    "reasoning": "The customer is asking about the status of their money transfer because it has not yet arrived to the beneficiary."
+  },
+  "draft": "Estimado cliente:\n\nEntiendo su preocupación sobre el envío a su mamá, transacción TX-G001. Hemos verificado el estado de su envío y, como indica el sistema, la transacción está pendiente y ha experimentado un retraso. \n\nEste tipo de demoras, aunque poco comunes, a veces ocurren. Nuestro equipo ya está revisando el inconveniente para que su envío se complete lo antes posible. \n\nLe avisaremos tan pronto tengamos una actualización o si necesitamos más información de su parte.",
+  "citations": [
+    {
+      "section_id": "SOP-2.2",
+      "title": "Stuck transactions — partner timeout",
+      "excerpt": "Provide the right script when a transaction is PENDING beyond the standard window due to partner-side delays or technical issues — without assigning fault or making promises Felix Pago cannot keep.",
+      "policy_zone": "GREEN"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "usted",
+      "applied_locale": "es-MX"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 45571
+    }
+  ],
+  "recommend_human_review": false,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 2889,
+    "latency_ms_total": 48461
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "ticket_id": "TKT-G006",
+  "timestamp": "2026-05-17T02:23:45.395474+00:00",
+  "classification": {
+    "category": "status_inquiry",
+    "blast_zone": "GREEN",
+    "confidence": 0.95,
+    "reasoning": "The customer is asking for the status of a Pix transfer that has not yet been received by the beneficiary."
+  },
+  "draft": "Prezado(a) cliente,\n\nEntendo sua preocupação com a transferência Pix de $500. Sua transação está atualmente pendente. O sistema Pix está experimentando uma lentidão momentânea. Sua transferência foi enviada e deve ser creditada em até 30 minutos. Não é necessária nenhuma ação adicional de sua parte neste momento.\n\nPermanecemos à disposição para qualquer dúvida.",
+  "citations": [
+    {
+      "section_id": "SOP-2.2",
+      "title": "Stuck transactions — partner timeout",
+      "excerpt": "Provide the right script when a transaction is PENDING beyond the standard window due to partner-side delays or technical issues — without assigning fault or making promises Felix Pago cannot keep. When to apply: - TransactionResolver flags anomaly \"stuck_in_pending.\"",
+      "policy_zone": "GREEN"
+    },
+    {
+      "section_id": "SOP-9.4",
+      "title": "Pix instant transfer specifics",
+      "excerpt": "O sistema Pix está experimentando lentidão momentânea. Sua transferência foi enviada e deve ser creditada em até 30 minutos. Não é necessária nenhuma ação adicional.",
+      "policy_zone": "GREEN"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "usted",
+      "applied_locale": "pt-BR"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 24368
+    }
+  ],
+  "recommend_human_review": false,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 3188,
+    "latency_ms_total": 27557
+  }
+}

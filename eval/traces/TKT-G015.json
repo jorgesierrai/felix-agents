@@ -1,0 +1,52 @@
+{
+  "ticket_id": "TKT-G015",
+  "timestamp": "2026-05-17T02:27:27.435561+00:00",
+  "classification": {
+    "category": "greeting_only",
+    "blast_zone": "GREEN",
+    "confidence": 0.95,
+    "reasoning": "The customer's message is a pure greeting with no specific question or complaint."
+  },
+  "draft": "¡Hola, buenos días! Veo que tu transacción TX-G015 está pendiente de ser completada. ¿En qué puedo ayudarte con esto hoy?",
+  "citations": [
+    {
+      "section_id": "SOP-1.1",
+      "title": "Greeting protocols by corridor",
+      "excerpt": "Establish the correct tone, register, and opening language for every customer-facing message based on the sender's corridor and demographic profile. Apply at the start of every agent-drafted reply when the ticket language is Spanish or Portuguese.",
+      "policy_zone": "GREEN"
+    },
+    {
+      "section_id": "SOP-7.1",
+      "title": "Repeat-contact handling",
+      "excerpt": "Define how to handle customers who have contacted Felix Pago multiple times in a short window about the same issue, balancing empathy with efficient escalation to prevent further churn.",
+      "policy_zone": "YELLOW"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "tú",
+      "applied_locale": "es-CO"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 21407
+    }
+  ],
+  "recommend_human_review": false,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 3014,
+    "latency_ms_total": 24421
+  }
+}

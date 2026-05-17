@@ -1,0 +1,46 @@
+{
+  "ticket_id": "TKT-G011",
+  "timestamp": "2026-05-17T02:25:41.060262+00:00",
+  "classification": {
+    "category": "fx_question",
+    "blast_zone": "GREEN",
+    "confidence": 0.95,
+    "reasoning": "The customer is asking why the exchange rate changed between the time of quoting and sending the transfer, which directly matches the definition of an 'fx_question'."
+  },
+  "draft": "Estimado/a cliente,\n\nGracias por contactarnos. Entendemos su consulta sobre la variación del tipo de cambio. Confirmamos que su transacción a Guatemala se completó exitosamente.\n\nRespecto al tipo de cambio, es importante saber que estos son fluctuantes y dependen de las condiciones del mercado en tiempo real. En Felix Pago, el tipo de cambio que se aplica a su envío es el que usted ve y confirma en la pantalla final antes de procesar la transacción. Este tipo se 'bloquea' en ese momento para su envío específico. Es por esto que puede haber una diferencia entre una cotización previa y el momento de la confirmación.\n\nEsperamos que esta explicación le sea útil. ¿Hay algo más en lo que podamos ayudarle con este envío?",
+  "citations": [
+    {
+      "section_id": "SOP-3.1",
+      "title": "FX rate explanation script",
+      "excerpt": "Equip agents to clearly explain why the amount received in local currency may differ from a customer's expectation, grounded in how Felix Pago's locked-quote mechanism works versus the real-time mid-market rate. When to apply: Customer complains that the recipient received less (or more) than expected. Customer questions the exchange rate shown on the receipt versus a rate seen online or at a competitor.",
+      "policy_zone": "GREEN"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "usted",
+      "applied_locale": "es-419"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 19984
+    }
+  ],
+  "recommend_human_review": false,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 3811,
+    "latency_ms_total": 23796
+  }
+}

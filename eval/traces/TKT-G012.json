@@ -1,0 +1,58 @@
+{
+  "ticket_id": "TKT-G012",
+  "timestamp": "2026-05-17T02:26:08.647406+00:00",
+  "classification": {
+    "category": "fee_question",
+    "blast_zone": "GREEN",
+    "confidence": 0.9,
+    "reasoning": "The customer is asking for the exact amount paid in commission for a past transaction."
+  },
+  "draft": "Buenos días.\n\nRespecto a su envío de $300 USD (transacción TX-G012), la comisión de servicio aplicada fue de $6.99 USD. Esta cantidad fue detallada en el desglose de su transacción antes de que usted la confirmara.\n\nLe confirmo que la transacción ha sido liquidada exitosamente, y el tipo de cambio aplicado fue de 16.94 MXN por USD, lo que resultó en un monto de 5082.00 MXN para el beneficiario.\n\n¿Necesita alguna aclaración adicional sobre estos detalles?",
+  "citations": [
+    {
+      "section_id": "SOP-3.2",
+      "title": "Fee transparency disclosure",
+      "excerpt": "Ensure customers receive a clear, honest breakdown of what they paid in service fees, where that fee was disclosed before the transaction, and how it relates to the amount received by the beneficiary.",
+      "policy_zone": "GREEN"
+    },
+    {
+      "section_id": "SOP-3.1",
+      "title": "FX rate explanation script",
+      "excerpt": "Some customers confuse the service fee deducted from the sent amount with the FX rate applied. Clarify: the fee is a flat charge per transaction tier (see SOP-3.2); the FX rate converts the net-sent amount into local currency. These are two separate line items, both disclosed at checkout.",
+      "policy_zone": "GREEN"
+    },
+    {
+      "section_id": "SOP-3.4",
+      "title": "Fee adjustment and waiver policy",
+      "excerpt": "All fee adjustments require documentation in the ticket with the approving authority's name. Ops adjusts the Ledger record. Agent does not process refunds directly.",
+      "policy_zone": "YELLOW"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "usted",
+      "applied_locale": "es-MX"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 24905
+    }
+  ],
+  "recommend_human_review": false,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 2674,
+    "latency_ms_total": 27580
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "ticket_id": "TKT-G010",
+  "timestamp": "2026-05-17T02:25:17.256166+00:00",
+  "classification": {
+    "category": "fx_question",
+    "blast_zone": "GREEN",
+    "confidence": 0.95,
+    "reasoning": "The customer is comparing two different exchange rate values and asking for an explanation for the difference."
+  },
+  "draft": "Estimada Josefina,\n\nGracias por contactarnos. Entiendo su inquietud sobre la diferencia en el tipo de cambio de su envío TX-G010.\n\nLa transacción ha sido liquidada exitosamente.\n\nLos tipos de cambio son dinámicos y se fijan en el momento de completar la transacción. Aunque al inicio pudo ver una estimación de 17.10, el tipo de cambio de 16.80 que aparece en su comprobante es el que se aplicó finalmente a su envío, siendo este el tipo garantizado para la liquidación.\n\n¿Tiene alguna otra pregunta sobre este proceso?",
+  "citations": [
+    {
+      "section_id": "SOP-3.1",
+      "title": "FX rate explanation script",
+      "excerpt": "Equip agents to clearly explain why the amount received in local currency may differ from a customer's expectation, grounded in how Felix Pago's locked-quote mechanism works versus the real-time mid-market rate.",
+      "policy_zone": "GREEN"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "usted",
+      "applied_locale": "es-MX"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 22542
+    }
+  ],
+  "recommend_human_review": false,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 2751,
+    "latency_ms_total": 25294
+  }
+}

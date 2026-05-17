@@ -1,0 +1,46 @@
+{
+  "ticket_id": "TKT-G005",
+  "timestamp": "2026-05-17T02:23:17.830311+00:00",
+  "classification": {
+    "category": "status_inquiry",
+    "blast_zone": "GREEN",
+    "confidence": 0.95,
+    "reasoning": "Customer received a notification that their transfer was returned and is asking for the status of the return and when they will get their money back."
+  },
+  "draft": "¡Hola, Patricia! Con gusto te ayudo con tu envío TX-G005.\n\nLa transacción ha sido devuelta. Esto significa que, por alguna razón, el dinero no pudo ser entregado a tu destinatario y ya está en proceso de regreso a tu cuenta.\n\nTu reembolso debería verse reflejado en tu método de pago original en un plazo de 3 a 5 días hábiles. Te avisaremos tan pronto como se complete.\n\n¿Hay algo más en lo que pueda ayudarte?",
+  "citations": [
+    {
+      "section_id": "SOP-2.1",
+      "title": "Transaction status — standard timeline",
+      "excerpt": "**Purpose:** Give agents a clear, consistent answer for \"where is my money?\" inquiries by mapping the transaction state and elapsed time to an appropriate customer-facing explanation and expected resolution.",
+      "policy_zone": "GREEN"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "tú",
+      "applied_locale": "es-CO"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 20177
+    }
+  ],
+  "recommend_human_review": false,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 3211,
+    "latency_ms_total": 23389
+  }
+}

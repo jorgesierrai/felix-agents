@@ -1,0 +1,52 @@
+{
+  "ticket_id": "TKT-G009",
+  "timestamp": "2026-05-17T02:24:51.941780+00:00",
+  "classification": {
+    "category": "amount_mismatch",
+    "blast_zone": "GREEN",
+    "confidence": 0.95,
+    "reasoning": "Customer states the recipient received less than the sent amount, fitting the definition of an amount_mismatch despite asking about a fee."
+  },
+  "draft": "¡Hola Miguel!\n\nEntiendo tu duda sobre la comisión y por qué el monto recibido por tu familia fue diferente. Te confirmo que tu transacción ha sido liquidada exitosamente.\n\nLa diferencia que notaste se debe a una comisión de servicio de $2.99 USD. Esta fue mostrada en la pantalla de confirmación antes de que autorizaras el envío, y también la puedes ver detallada en el comprobante que te enviamos. Por lo tanto, de los $150 USD que enviaste, el monto final considerado para tu familiar fue de $147.01 USD, que es lo que se convirtió a pesos mexicanos.\n\n¿Tienes alguna otra pregunta?",
+  "citations": [
+    {
+      "section_id": "SOP-3.2",
+      "title": "Fee transparency disclosure",
+      "excerpt": "El cargo de servicio aplicado fue de USD $[fee_usd], que corresponde a envíos en el rango de [rango de monto]. Esta comisión fue informada en la pantalla de confirmación antes de que usted autorizara el envío, y también aparece detallada en el comprobante que le enviamos al correo [email].",
+      "policy_zone": "GREEN"
+    },
+    {
+      "section_id": "SOP-3.1",
+      "title": "FX rate explanation script",
+      "excerpt": "Equip agents to clearly explain why the amount received in local currency may differ from a customer's expectation, grounded in how Felix Pago's locked-quote mechanism works versus the real-time mid-market rate.",
+      "policy_zone": "GREEN"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "tú",
+      "applied_locale": "es-MX"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 21562
+    }
+  ],
+  "recommend_human_review": false,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 3883,
+    "latency_ms_total": 25446
+  }
+}

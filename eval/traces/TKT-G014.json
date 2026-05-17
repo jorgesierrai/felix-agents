@@ -1,0 +1,46 @@
+{
+  "ticket_id": "TKT-G014",
+  "timestamp": "2026-05-17T02:27:02.998260+00:00",
+  "classification": {
+    "category": "refund_under_200",
+    "blast_zone": "GREEN",
+    "confidence": 0.95,
+    "reasoning": "The customer is requesting a refund for a transfer of $180, which is under the $200 threshold for this category."
+  },
+  "draft": "Hola Patricia,\n\nEntiendo tu preocupación por el envío de $180 a Colombia. Revisé tu transacción y confirmo que está pendiente y ha experimentado un retraso. \n\nComo solicitaste un reembolso y la transacción se encuentra en este estado, podemos iniciar la cancelación y procesar la devolución de tu dinero. El monto de $180 USD estará disponible en tu cuenta de Felix Pago en 2 a 5 días hábiles.\n\n¿Confirmas que quieres proceder con la cancelación y el reembolso?",
+  "citations": [
+    {
+      "section_id": "SOP-4.1",
+      "title": "Refund handling — under $200",
+      "excerpt": "Customer requests a refund for a transaction with amount_sent_usd ≤ $200. Transaction state is RETURNED, or customer claims funds were never received and TransactionResolver confirms PENDING beyond the corridor-specific stuck threshold (SOP-2.2).",
+      "policy_zone": "GREEN"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "tú",
+      "applied_locale": "es-CO"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 19183
+    }
+  ],
+  "recommend_human_review": false,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 3015,
+    "latency_ms_total": 22199
+  }
+}

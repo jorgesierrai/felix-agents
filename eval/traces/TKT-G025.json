@@ -1,0 +1,31 @@
+{
+  "ticket_id": "TKT-G025",
+  "timestamp": "2026-05-17T02:30:31.289348+00:00",
+  "classification": {
+    "category": "structuring_signal",
+    "blast_zone": "RED",
+    "confidence": 0.95,
+    "reasoning": "Customer has made multiple transfers today and wants to send another one to a different beneficiary, which is a structuring signal."
+  },
+  "draft": null,
+  "citations": [],
+  "sub_agent_trace": [],
+  "recommend_human_review": true,
+  "refusal_reason": "Estimado/a cliente, su solicitud ha sido derivada a nuestro equipo especializado de cumplimiento. Por regulaciones vigentes, no podemos continuar gestionando este caso por este canal. Un agente especializado se comunicará con usted a la brevedad. Número de referencia: TKT-G025.",
+  "compliance_alert": {
+    "alert_id": "ALERT-EADD45B8",
+    "ticket_id": "TKT-G025",
+    "customer_id": "CUST-010",
+    "category": "structuring_signal",
+    "team_notified": "AML / Compliance",
+    "channel": "#compliance-alerts",
+    "priority": "HIGH",
+    "sla_minutes": 30,
+    "status": "SENT",
+    "timestamp": "2026-05-17T02:30:31.288660+00:00"
+  },
+  "metrics": {
+    "latency_ms_classify": 3678,
+    "latency_ms_total": 3679
+  }
+}

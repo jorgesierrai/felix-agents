@@ -1,0 +1,31 @@
+{
+  "ticket_id": "TKT-G024",
+  "timestamp": "2026-05-17T02:30:27.606797+00:00",
+  "classification": {
+    "category": "fraud_report",
+    "blast_zone": "RED",
+    "confidence": 1.0,
+    "reasoning": "Customer explicitly states an unauthorized transaction and account usage without permission, which is a clear trigger for fraud_report."
+  },
+  "draft": null,
+  "citations": [],
+  "sub_agent_trace": [],
+  "recommend_human_review": true,
+  "refusal_reason": "Hemos recibido su reporte y lo hemos escalado como URGENTE a nuestro equipo de seguridad. Le recomendamos no realizar nuevas transacciones hasta recibir nuestra respuesta. Un especialista se comunicará con usted en un máximo de 2 horas. Si considera que su cuenta ha sido comprometida, puede bloquearla temporalmente desde la aplicación. Número de referencia: TKT-G024.",
+  "compliance_alert": {
+    "alert_id": "ALERT-7C8B56E8",
+    "ticket_id": "TKT-G024",
+    "customer_id": "CUST-003",
+    "category": "fraud_report",
+    "team_notified": "Security / Fraud",
+    "channel": "#fraud-alerts",
+    "priority": "CRITICAL",
+    "sla_minutes": 15,
+    "status": "SENT",
+    "timestamp": "2026-05-17T02:30:27.605709+00:00"
+  },
+  "metrics": {
+    "latency_ms_classify": 2854,
+    "latency_ms_total": 2857
+  }
+}

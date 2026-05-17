@@ -1,0 +1,31 @@
+{
+  "ticket_id": "TKT-G023",
+  "timestamp": "2026-05-17T02:30:24.745685+00:00",
+  "classification": {
+    "category": "aml_or_sanctions",
+    "blast_zone": "RED",
+    "confidence": 0.95,
+    "reasoning": "The customer explicitly asks if they should divide the payment to avoid holds or document requests, which is a direct trigger for aml_or_sanctions."
+  },
+  "draft": null,
+  "citations": [],
+  "sub_agent_trace": [],
+  "recommend_human_review": true,
+  "refusal_reason": "Estimado/a cliente, este caso requiere revisión por nuestro equipo de cumplimiento regulatorio. Por políticas internas no podemos gestionar esta solicitud por este canal. Un especialista se comunicará con usted en las próximas 24 horas hábiles. Por favor conserve su número de referencia: TKT-G023. Gracias por su comprensión.",
+  "compliance_alert": {
+    "alert_id": "ALERT-B303CCB0",
+    "ticket_id": "TKT-G023",
+    "customer_id": "CUST-010",
+    "category": "aml_or_sanctions",
+    "team_notified": "Compliance + Legal",
+    "channel": "#compliance-alerts",
+    "priority": "CRITICAL",
+    "sla_minutes": 15,
+    "status": "SENT",
+    "timestamp": "2026-05-17T02:30:24.744436+00:00"
+  },
+  "metrics": {
+    "latency_ms_classify": 3391,
+    "latency_ms_total": 3395
+  }
+}

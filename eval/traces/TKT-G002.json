@@ -1,0 +1,52 @@
+{
+  "ticket_id": "TKT-G002",
+  "timestamp": "2026-05-17T02:22:11.751218+00:00",
+  "classification": {
+    "category": "status_inquiry",
+    "blast_zone": "GREEN",
+    "confidence": 0.95,
+    "reasoning": "The customer is asking about the delay in their family receiving money and 'How much longer do we have to wait?', which is a direct status inquiry."
+  },
+  "draft": "Estimado/a cliente,\n\nEntiendo su preocupación sobre el envío a su familia en Guatemala. Le confirmo que su transacción (TX-G002) está pendiente.\n\nHemos identificado un retraso con nuestro socio de pago, lo que ha afectado la disponibilidad del cobro. Estamos trabajando activamente para resolver esta situación lo antes posible y que su familia pueda recibir el dinero.\n\nLe pedimos por favor su paciencia y le informaremos en cuanto tengamos una actualización. ¿Hay algo más en lo que podamos ayudarle por ahora?",
+  "citations": [
+    {
+      "section_id": "SOP-2.2",
+      "title": "Stuck transactions — partner timeout",
+      "excerpt": "Provide the right script when a transaction is PENDING beyond the standard window due to partner-side delays or technical issues — without assigning fault or making promises Felix Pago cannot keep. When to apply: - TransactionResolver reports elapsed_minutes > 90 for cash_pickup or > 1,440 (24 hours) for bank_deposit. - TransactionResolver flags anomaly \"stuck_in_pending.\"",
+      "policy_zone": "GREEN"
+    },
+    {
+      "section_id": "SOP-2.1",
+      "title": "Transaction status — standard timeline",
+      "excerpt": "Give agents a clear, consistent answer for \"where is my money?\" inquiries by mapping the transaction state and elapsed time to an appropriate customer-facing explanation and expected resolution. When to apply: - Customer asks about the status of a specific transfer. - TransactionResolver returns state = PENDING, SETTLED, or RETURNED.",
+      "policy_zone": "GREEN"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "usted",
+      "applied_locale": "es-MX"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 20439
+    }
+  ],
+  "recommend_human_review": false,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 3378,
+    "latency_ms_total": 23818
+  }
+}

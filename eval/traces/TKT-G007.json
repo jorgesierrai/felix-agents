@@ -1,0 +1,46 @@
+{
+  "ticket_id": "TKT-G007",
+  "timestamp": "2026-05-17T02:24:09.435588+00:00",
+  "classification": {
+    "category": "amount_mismatch",
+    "blast_zone": "GREEN",
+    "confidence": 0.9,
+    "reasoning": "The customer states a specific amount received in local currency was less than expected, aligning with an amount mismatch, even though an exchange rate is mentioned as context for the discrepancy."
+  },
+  "draft": "Estimado Eduardo,\n\nEntiendo su preocupación sobre el monto recibido por su mamá. Le confirmo que la transacción TX-G007 ha sido liquidada y su mamá recibió 3,350 pesos.\n\nEl tipo de cambio que se aplica es el que se fija al momento de confirmar su envío. Aunque usted pudo haber visto una tasa de 17.00 al inicio, el tipo de cambio final aplicado para sus $200 fue de 16.75 MXN por dólar, resultando en los 3,350 pesos recibidos. Esto puede ocurrir si hay una variación entre el momento de la cotización y la confirmación final.\n\n¿Hay algo más en lo que podamos ayudarle hoy?",
+  "citations": [
+    {
+      "section_id": "SOP-3.1",
+      "title": "FX rate explanation script",
+      "excerpt": "Equip agents to clearly explain why the amount received in local currency may differ from a customer's expectation, grounded in how Felix Pago's locked-quote mechanism works versus the real-time mid-market rate. Apply when the customer complains that the recipient received less (or more) than expected or questions the exchange rate shown on the receipt versus a rate seen online or at a competitor.",
+      "policy_zone": "GREEN"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "usted",
+      "applied_locale": "es-MX"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 19973
+    }
+  ],
+  "recommend_human_review": false,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 4058,
+    "latency_ms_total": 24032
+  }
+}

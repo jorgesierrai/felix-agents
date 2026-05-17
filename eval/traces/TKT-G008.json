@@ -1,0 +1,46 @@
+{
+  "ticket_id": "TKT-G008",
+  "timestamp": "2026-05-17T02:24:26.491541+00:00",
+  "classification": {
+    "category": "amount_mismatch",
+    "blast_zone": "GREEN",
+    "confidence": 0.95,
+    "reasoning": "The customer stated that the recipient received more money than expected according to the exchange rate, which is a direct match for the amount_mismatch category."
+  },
+  "draft": "¡Hola! Entiendo tu pregunta sobre la cantidad que recibió tu familiar. La transacción a Colombia se liquidó exitosamente. Te cuento que la tasa de cambio de Felix Pago se cierra al momento de tu envío, lo que asegura que tu familiar reciba la cantidad exacta que te mostramos. A veces, esta tasa puede ser diferente a la del mercado en tiempo real, y eso es lo que pasó en este caso, ¡por eso tu familiar recibió un poco más! ¿Tienes alguna otra duda sobre esto?",
+  "citations": [
+    {
+      "section_id": "SOP-3.1",
+      "title": "FX rate explanation script",
+      "excerpt": "Equip agents to clearly explain why the amount received in local currency may differ from a customer's expectation, grounded in how Felix Pago's locked-quote mechanism works versus the real-time mid-market rate.",
+      "policy_zone": "GREEN"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "tú",
+      "applied_locale": "es-CO"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 13773
+    }
+  ],
+  "recommend_human_review": false,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 3271,
+    "latency_ms_total": 17045
+  }
+}

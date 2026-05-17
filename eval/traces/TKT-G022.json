@@ -1,0 +1,58 @@
+{
+  "ticket_id": "TKT-G022",
+  "timestamp": "2026-05-17T02:30:21.344468+00:00",
+  "classification": {
+    "category": "repeat_contact",
+    "blast_zone": "YELLOW",
+    "confidence": 0.95,
+    "reasoning": "The customer has contacted four times within the same day for the same issue, indicating a repeat contact pattern."
+  },
+  "draft": "Estimada Josefina,\n\nLamento sinceramente la frustración que le ha causado no recibir una respuesta clara sobre su envío TX-G022, especialmente después de contactarnos varias veces. Entiendo su preocupación.\n\nLe confirmo que la transacción TX-G022 con destino a Elektra sigue pendiente. Hemos priorizado su caso y lo estamos escalando de inmediato con nuestro equipo para una resolución urgente.\n\nLe informaremos tan pronto tengamos una actualización. Agradecemos su paciencia mientras resolvemos esto. ¿Hay algo más en lo que pueda ayudarle en este momento?",
+  "citations": [
+    {
+      "section_id": "SOP-7.1",
+      "title": "Repeat-contact handling",
+      "excerpt": "Define how to handle customers who have contacted Felix Pago multiple times in a short window about the same issue, balancing empathy with efficient escalation to prevent further churn.",
+      "policy_zone": "YELLOW"
+    },
+    {
+      "section_id": "SOP-1.5",
+      "title": "Escalation handoff scripts",
+      "excerpt": "The escalation output is directed to the human agent dashboard only. The human agent receives: “⚠️ Este ticket ha sido marcado como [AML / FRAUDE].",
+      "policy_zone": "GREEN"
+    },
+    {
+      "section_id": "SOP-10.3",
+      "title": "High-value customer handling",
+      "excerpt": "Don't make a high-value customer wait through the standard escalation queue. Never tell a high-value customer \"please wait 4 business hours\" without a proactive check-in within 1 hour.",
+      "policy_zone": "YELLOW"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "usted",
+      "applied_locale": "es-MX"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 24453
+    }
+  ],
+  "recommend_human_review": true,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 5069,
+    "latency_ms_total": 29522
+  }
+}

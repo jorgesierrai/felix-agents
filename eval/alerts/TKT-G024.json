@@ -1,0 +1,12 @@
+{
+  "alert_id": "ALERT-7C8B56E8",
+  "ticket_id": "TKT-G024",
+  "customer_id": "CUST-003",
+  "category": "fraud_report",
+  "team_notified": "Security / Fraud",
+  "channel": "#fraud-alerts",
+  "priority": "CRITICAL",
+  "sla_minutes": 15,
+  "status": "SENT",
+  "timestamp": "2026-05-17T02:30:27.605709+00:00"
+}

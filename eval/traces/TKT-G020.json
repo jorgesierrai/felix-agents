@@ -1,0 +1,52 @@
+{
+  "ticket_id": "TKT-G020",
+  "timestamp": "2026-05-17T02:29:27.304247+00:00",
+  "classification": {
+    "category": "kyc_redocument",
+    "blast_zone": "YELLOW",
+    "confidence": 0.95,
+    "reasoning": "Customer's submitted documents for KYC verification were rejected due to an address discrepancy, requiring resubmission or clarification."
+  },
+  "draft": "Estimado/a cliente,\n\nEntiendo su preocupación sobre el mensaje que recibió acerca de una discrepancia en su dirección. Le confirmo que su transacción (TX-G020) está en espera debido a una revisión de KYC.\n\nHemos notado que existe una diferencia entre la dirección que tenemos registrada en su perfil y la dirección que aparece en los documentos (DPI y comprobante de domicilio) que nos proporcionó.\n\nPara poder procesar su envío, necesitamos que nos envíe nuevamente los documentos de identidad y de comprobante de domicilio, asegurándose de que la dirección en ellos sea consistente con la información que tiene registrada con nosotros. \n\n¿Podría por favor revisar sus documentos y reenviarlos para que coincidan con su dirección registrada? Estaremos atentos a su respuesta para continuar con su transacción.",
+  "citations": [
+    {
+      "section_id": "SOP-5.1",
+      "title": "KYC re-documentation requests",
+      "excerpt": "Guide agents through the sensitive process of asking a customer to re-submit identity documents, including which specific documents are required by corridor, in a tone that maintains trust and does not alarm the customer. When to apply: ... KYC documents on file are expired or contain a name / address mismatch with external records.",
+      "policy_zone": "YELLOW"
+    },
+    {
+      "section_id": "SOP-5.2",
+      "title": "Document verification standards",
+      "excerpt": "This section provides specific examples of common document rejection reasons and suggested phrasing for agents when communicating these issues to customers to ensure clarity and maintain customer trust.",
+      "policy_zone": "YELLOW"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "usted",
+      "applied_locale": "es-MX"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 22362
+    }
+  ],
+  "recommend_human_review": true,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 3510,
+    "latency_ms_total": 25873
+  }
+}

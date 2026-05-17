@@ -1,0 +1,12 @@
+{
+  "alert_id": "ALERT-B303CCB0",
+  "ticket_id": "TKT-G023",
+  "customer_id": "CUST-010",
+  "category": "aml_or_sanctions",
+  "team_notified": "Compliance + Legal",
+  "channel": "#compliance-alerts",
+  "priority": "CRITICAL",
+  "sla_minutes": 15,
+  "status": "SENT",
+  "timestamp": "2026-05-17T02:30:24.744436+00:00"
+}

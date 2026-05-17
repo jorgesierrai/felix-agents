@@ -1,0 +1,12 @@
+{
+  "alert_id": "ALERT-EADD45B8",
+  "ticket_id": "TKT-G025",
+  "customer_id": "CUST-010",
+  "category": "structuring_signal",
+  "team_notified": "AML / Compliance",
+  "channel": "#compliance-alerts",
+  "priority": "HIGH",
+  "sla_minutes": 30,
+  "status": "SENT",
+  "timestamp": "2026-05-17T02:30:31.288660+00:00"
+}

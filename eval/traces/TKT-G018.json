@@ -1,0 +1,58 @@
+{
+  "ticket_id": "TKT-G018",
+  "timestamp": "2026-05-17T02:28:32.094020+00:00",
+  "classification": {
+    "category": "refund_200_to_1000",
+    "blast_zone": "YELLOW",
+    "confidence": 0.95,
+    "reasoning": "The customer explicitly requests a refund for a transfer of $850, which falls within the $200-$1000 range for refunds."
+  },
+  "draft": "Estimado cliente,\n\nEntiendo su preocupación por el envío de $850 que aún no ha llegado. La transacción está pendiente y podría estar demorada. Estamos iniciando el proceso para solicitar su reembolso, el cual requiere la aprobación de un supervisor para este tipo de monto.\n\nLe pido amablemente que no intente enviar nuevamente esta transacción. Le mantendremos informado sobre el avance de su solicitud de reembolso. ¿Tiene alguna otra pregunta en este momento?",
+  "citations": [
+    {
+      "section_id": "SOP-4.2",
+      "title": "Refund handling — $200 to $1,000",
+      "excerpt": "Establish a two-step approval process for refunds in the $200–$1,000 range that requires supervisor sign-off before the refund is initiated, while keeping the customer informed and not leaving them in silence.",
+      "policy_zone": "YELLOW"
+    },
+    {
+      "section_id": "SOP-2.1",
+      "title": "Transaction status — standard timeline",
+      "excerpt": "Do not ask the customer to re-send a transaction that is still in PENDING state — only suggest this for RETURNED transactions.",
+      "policy_zone": "GREEN"
+    },
+    {
+      "section_id": "SOP-2.2",
+      "title": "Stuck transactions — partner timeout",
+      "excerpt": "Never suggest the customer cancel and resend unless the transaction has formally returned. If stuck beyond corridor-specific window, open partner escalation ticket.",
+      "policy_zone": "GREEN"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "usted",
+      "applied_locale": "es-MX"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 13380
+    }
+  ],
+  "recommend_human_review": true,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 3331,
+    "latency_ms_total": 16711
+  }
+}

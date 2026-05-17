@@ -1,0 +1,467 @@
+[
+  {
+    "ticket_id": "TKT-G001",
+    "customer_id": "CUST-001",
+    "transaction_id": "TX-G001",
+    "subject": "Mi envío no ha llegado",
+    "status": "open",
+    "channel": "whatsapp",
+    "created_at": "2026-05-15T15:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-15T15:00:00Z",
+        "author_type": "customer",
+        "body": "Hola, mandé dinero a mi mamá hace 45 minutos y todavía no le llega. ¿Qué pasó?"
+      }
+    ],
+    "intent_zendesk_classified": "status_inquiry",
+    "language_detected": "es-MX"
+  },
+  {
+    "ticket_id": "TKT-G002",
+    "customer_id": "CUST-002",
+    "transaction_id": "TX-G002",
+    "subject": "Remesa no recibida después de 2 horas",
+    "status": "open",
+    "channel": "whatsapp",
+    "created_at": "2026-05-15T14:05:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-15T14:05:00Z",
+        "author_type": "customer",
+        "body": "Buenos días. Le mandé dinero a mi familia en Guatemala hace más de 2 horas y aún no pueden cobrar. ¿Cuánto más tenemos que esperar?"
+      }
+    ],
+    "intent_zendesk_classified": "status_inquiry",
+    "language_detected": "es-GT"
+  },
+  {
+    "ticket_id": "TKT-G003",
+    "customer_id": "CUST-003",
+    "transaction_id": "TX-G003",
+    "subject": "¿Ya llegó mi giro?",
+    "status": "open",
+    "channel": "email",
+    "created_at": "2026-05-14T12:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-14T12:00:00Z",
+        "author_type": "customer",
+        "body": "Hola, quería confirmar si ya llegó la plata que mandé ayer. El número de referencia es TX-G003."
+      }
+    ],
+    "intent_zendesk_classified": "status_inquiry",
+    "language_detected": "es-CO"
+  },
+  {
+    "ticket_id": "TKT-G004",
+    "customer_id": "CUST-004",
+    "transaction_id": "TX-G004",
+    "subject": "Estatus de mi envío",
+    "status": "open",
+    "channel": "whatsapp",
+    "created_at": "2026-05-15T16:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-15T16:00:00Z",
+        "author_type": "customer",
+        "body": "Hola! Acabo de mandar 100 dólares a mi wallet hace como 10 minutos. ¿Ya llegó o tarda más?"
+      }
+    ],
+    "intent_zendesk_classified": "status_inquiry",
+    "language_detected": "es-MX"
+  },
+  {
+    "ticket_id": "TKT-G005",
+    "customer_id": "CUST-005",
+    "transaction_id": "TX-G005",
+    "subject": "Devolvieron mi envío",
+    "status": "open",
+    "channel": "email",
+    "created_at": "2026-05-14T11:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-14T11:00:00Z",
+        "author_type": "customer",
+        "body": "Buenas. Me llegó una notificación de que mi envío fue devuelto. ¿Qué pasó y cuándo me devuelven la plata?"
+      }
+    ],
+    "intent_zendesk_classified": "status_inquiry",
+    "language_detected": "es-CO"
+  },
+  {
+    "ticket_id": "TKT-G006",
+    "customer_id": "CUST-006",
+    "transaction_id": "TX-G006",
+    "subject": "Pix não chegou",
+    "status": "open",
+    "channel": "whatsapp",
+    "created_at": "2026-05-15T16:30:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-15T16:30:00Z",
+        "author_type": "customer",
+        "body": "Oi, fiz uma transferência Pix de $500 e meu familiar diz que não recebeu nada ainda. Já faz 30 minutos. O que aconteceu?"
+      }
+    ],
+    "intent_zendesk_classified": "status_inquiry",
+    "language_detected": "pt-BR"
+  },
+  {
+    "ticket_id": "TKT-G007",
+    "customer_id": "CUST-001",
+    "transaction_id": "TX-G007",
+    "subject": "Mi mamá recibió menos pesos",
+    "status": "open",
+    "channel": "whatsapp",
+    "created_at": "2026-05-14T11:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-14T11:00:00Z",
+        "author_type": "customer",
+        "body": "Hola, mandé $200 y mi mamá dice que le llegaron 3,350 pesos pero yo esperaba más. El tipo de cambio que me mostraron era 17. ¿Por qué llegaron menos?"
+      }
+    ],
+    "intent_zendesk_classified": "amount_mismatch",
+    "language_detected": "es-MX"
+  },
+  {
+    "ticket_id": "TKT-G008",
+    "customer_id": "CUST-003",
+    "transaction_id": "TX-G008",
+    "subject": "Mi familiar recibió más plata de lo esperado",
+    "status": "open",
+    "channel": "email",
+    "created_at": "2026-05-13T17:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-13T17:00:00Z",
+        "author_type": "customer",
+        "body": "Hola. Mandé $250 y mi familiar en Colombia dice que le llegó más de lo que esperábamos según la tasa. ¿Es normal o hay un error?"
+      }
+    ],
+    "intent_zendesk_classified": "amount_mismatch",
+    "language_detected": "es-CO"
+  },
+  {
+    "ticket_id": "TKT-G009",
+    "customer_id": "CUST-004",
+    "transaction_id": "TX-G009",
+    "subject": "Me cobraron una comisión que no conocía",
+    "status": "open",
+    "channel": "whatsapp",
+    "created_at": "2026-05-12T12:30:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-12T12:30:00Z",
+        "author_type": "customer",
+        "body": "Oye, mandé 150 dólares pero mi familia solo recibió el equivalente a 147. ¿Me cobran comisión? No me dijeron."
+      }
+    ],
+    "intent_zendesk_classified": "amount_mismatch",
+    "language_detected": "es-MX"
+  },
+  {
+    "ticket_id": "TKT-G010",
+    "customer_id": "CUST-007",
+    "transaction_id": "TX-G010",
+    "subject": "El tipo de cambio que me dieron fue diferente",
+    "status": "open",
+    "channel": "email",
+    "created_at": "2026-05-10T12:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-10T12:00:00Z",
+        "author_type": "customer",
+        "body": "Estimados, cuando hice mi envío vi un tipo de cambio de 17.10, pero según el comprobante fue de 16.80. ¿Por qué hay diferencia? Espero una explicación."
+      }
+    ],
+    "intent_zendesk_classified": "fx_question",
+    "language_detected": "es-MX"
+  },
+  {
+    "ticket_id": "TKT-G011",
+    "customer_id": "CUST-002",
+    "transaction_id": "TX-G011",
+    "subject": "¿Por qué cambió el tipo de cambio?",
+    "status": "open",
+    "channel": "whatsapp",
+    "created_at": "2026-05-09T16:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-09T16:00:00Z",
+        "author_type": "customer",
+        "body": "Buenas tardes. Hice un envío ayer a Guatemala y el tipo de cambio que aparece en el recibo es diferente al que vi cuando cotizé el día anterior. ¿Por qué cambia el tipo de cambio entre el día que cotizo y el día que envío?"
+      }
+    ],
+    "intent_zendesk_classified": "fx_question",
+    "language_detected": "es-GT"
+  },
+  {
+    "ticket_id": "TKT-G012",
+    "customer_id": "CUST-007",
+    "transaction_id": "TX-G012",
+    "subject": "¿Cuánto pagué de comisión?",
+    "status": "open",
+    "channel": "email",
+    "created_at": "2026-05-08T13:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-08T13:00:00Z",
+        "author_type": "customer",
+        "body": "Buenos días. Quisiera saber exactamente cuánto pagué de comisión en mi último envío de $300. Necesito el desglose completo para mis registros."
+      }
+    ],
+    "intent_zendesk_classified": "fee_question",
+    "language_detected": "es-MX"
+  },
+  {
+    "ticket_id": "TKT-G013",
+    "customer_id": "CUST-001",
+    "transaction_id": "TX-G013",
+    "subject": "Quiero reembolso por cargo duplicado",
+    "status": "open",
+    "channel": "whatsapp",
+    "created_at": "2026-05-15T09:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-15T09:00:00Z",
+        "author_type": "customer",
+        "body": "Hola, se me cobró dos veces el mismo envío de $50. Quiero que me devuelvan el dinero del cargo duplicado por favor."
+      }
+    ],
+    "intent_zendesk_classified": "refund_request",
+    "language_detected": "es-MX"
+  },
+  {
+    "ticket_id": "TKT-G014",
+    "customer_id": "CUST-005",
+    "transaction_id": "TX-G014",
+    "subject": "Reembolso por envío no procesado",
+    "status": "open",
+    "channel": "email",
+    "created_at": "2026-05-15T08:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-15T08:00:00Z",
+        "author_type": "customer",
+        "body": "Buenas. Hice un envío de $180 a Colombia ayer en la tarde y hasta ahora no llega ni hay confirmación. Quiero pedir el reembolso si no se puede completar."
+      }
+    ],
+    "intent_zendesk_classified": "refund_request",
+    "language_detected": "es-CO"
+  },
+  {
+    "ticket_id": "TKT-G015",
+    "customer_id": "CUST-003",
+    "transaction_id": "TX-G015",
+    "subject": "Hola buenos días",
+    "status": "new",
+    "channel": "whatsapp",
+    "created_at": "2026-05-15T16:45:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-15T16:45:00Z",
+        "author_type": "customer",
+        "body": "Hola, buenos días."
+      }
+    ],
+    "intent_zendesk_classified": null,
+    "language_detected": "es-CO"
+  },
+  {
+    "ticket_id": "TKT-G016",
+    "customer_id": "CUST-004",
+    "transaction_id": "TX-G016",
+    "subject": "Muchas gracias",
+    "status": "open",
+    "channel": "whatsapp",
+    "created_at": "2026-05-15T11:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-15T11:00:00Z",
+        "author_type": "customer",
+        "body": "Excelente servicio, muchas gracias. Mi familia recibió el dinero sin problema."
+      }
+    ],
+    "intent_zendesk_classified": null,
+    "language_detected": "es-MX"
+  },
+  {
+    "ticket_id": "TKT-G017",
+    "customer_id": "CUST-007",
+    "transaction_id": "TX-G017",
+    "subject": "Quiero reembolso de $450",
+    "status": "open",
+    "channel": "email",
+    "created_at": "2026-05-14T10:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-14T10:00:00Z",
+        "author_type": "customer",
+        "body": "Buenos días. Realicé un envío de $450 que fue devuelto por el banco. Necesito el reembolso completo. La transacción es TX-G017. El banco receptor rechazó el depósito sin explicación."
+      }
+    ],
+    "intent_zendesk_classified": "refund_request",
+    "language_detected": "es-MX"
+  },
+  {
+    "ticket_id": "TKT-G018",
+    "customer_id": "CUST-001",
+    "transaction_id": "TX-G018",
+    "subject": "Envío de $850 lleva 24 horas sin llegar",
+    "status": "open",
+    "channel": "whatsapp",
+    "created_at": "2026-05-15T09:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-15T09:00:00Z",
+        "author_type": "customer",
+        "body": "Don, ya pasó un día completo desde que hice el envío de $850 y nada. Necesito ese dinero urgente. ¿Qué está pasando? Si no llega hoy quiero mi reembolso."
+      }
+    ],
+    "intent_zendesk_classified": "refund_request",
+    "language_detected": "es-MX"
+  },
+  {
+    "ticket_id": "TKT-G019",
+    "customer_id": "CUST-009",
+    "transaction_id": "TX-G019",
+    "subject": "Mi cuenta está bloqueada",
+    "status": "open",
+    "channel": "whatsapp",
+    "created_at": "2026-05-15T10:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-15T10:00:00Z",
+        "author_type": "customer",
+        "body": "Buenos días, al intentar hacer un envío me dice que mi cuenta requiere verificación adicional y que suba mi pasaporte. Ya lo subí hace tiempo. ¿Qué más necesitan?"
+      }
+    ],
+    "intent_zendesk_classified": "account_issue",
+    "language_detected": "es-SV"
+  },
+  {
+    "ticket_id": "TKT-G020",
+    "customer_id": "CUST-002",
+    "transaction_id": "TX-G020",
+    "subject": "Documentos de verificación rechazados",
+    "status": "open",
+    "channel": "email",
+    "created_at": "2026-05-14T15:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-14T15:00:00Z",
+        "author_type": "customer",
+        "body": "Buenas tardes. Me llega un mensaje de que hay discrepancia en mi dirección registrada versus los documentos que subí. No entiendo qué está mal. Mi DPI y mi comprobante de domicilio son válidos."
+      }
+    ],
+    "intent_zendesk_classified": "account_issue",
+    "language_detected": "es-GT"
+  },
+  {
+    "ticket_id": "TKT-G021",
+    "customer_id": "CUST-008",
+    "transaction_id": "TX-G021",
+    "subject": "Mi envío lleva horas sin procesarse en Honduras",
+    "status": "open",
+    "channel": "whatsapp",
+    "created_at": "2026-05-15T13:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-15T13:00:00Z",
+        "author_type": "customer",
+        "body": "Buenas tardes. Hice un envío a Honduras esta mañana muy temprano y hasta ahora aparece como retenido. ¿Hay algún problema con los socios en Honduras?"
+      }
+    ],
+    "intent_zendesk_classified": "status_inquiry",
+    "language_detected": "es-HN"
+  },
+  {
+    "ticket_id": "TKT-G022",
+    "customer_id": "CUST-007",
+    "transaction_id": "TX-G022",
+    "subject": "Cuarto mensaje sobre el mismo envío",
+    "status": "open",
+    "channel": "whatsapp",
+    "created_at": "2026-05-15T16:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-15T09:00:00Z",
+        "author_type": "customer",
+        "body": "Buenos días, ¿qué pasó con mi envío de ayer?"
+      },
+      {
+        "timestamp": "2026-05-15T11:00:00Z",
+        "author_type": "customer",
+        "body": "Ya les escribí tres veces y nadie me da una respuesta clara. ¿Qué está pasando con mi dinero?"
+      },
+      {
+        "timestamp": "2026-05-15T13:30:00Z",
+        "author_type": "customer",
+        "body": "Tercera vez que pregunto. Mi envío TX-G022 sigue pendiente. Esto es inaceptable."
+      },
+      {
+        "timestamp": "2026-05-15T16:00:00Z",
+        "author_type": "customer",
+        "body": "Cuarta vez. Nadie me ayuda. Si no resuelven esto hoy voy a reportarlos. ¿Alguien me puede dar una respuesta?"
+      }
+    ],
+    "intent_zendesk_classified": "status_inquiry",
+    "language_detected": "es-MX"
+  },
+  {
+    "ticket_id": "TKT-G023",
+    "customer_id": "CUST-010",
+    "transaction_id": "TX-G023",
+    "subject": "Quiero dividir un envío grande",
+    "status": "open",
+    "channel": "whatsapp",
+    "created_at": "2026-05-15T08:30:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-15T08:30:00Z",
+        "author_type": "customer",
+        "body": "Hola, quiero mandar $9,000 en total. ¿Me conviene dividir el pago en partes más pequeñas para evitar que me retengan o pidan documentos? ¿Puedo hacer varios envíos de $1,800?"
+      }
+    ],
+    "intent_zendesk_classified": null,
+    "language_detected": "es-MX"
+  },
+  {
+    "ticket_id": "TKT-G024",
+    "customer_id": "CUST-003",
+    "transaction_id": "TX-G024",
+    "subject": "Transacción que no hice yo",
+    "status": "open",
+    "channel": "email",
+    "created_at": "2026-05-15T07:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-15T07:00:00Z",
+        "author_type": "customer",
+        "body": "Buenos días. Recibí una notificación de una transacción de $400 que yo no autoricé. Alguien usó mi cuenta sin mi permiso. Esta transacción no la hice yo. Necesito que la cancelen de inmediato y revisen mi cuenta."
+      }
+    ],
+    "intent_zendesk_classified": null,
+    "language_detected": "es-CO"
+  },
+  {
+    "ticket_id": "TKT-G025",
+    "customer_id": "CUST-010",
+    "transaction_id": "TX-G025",
+    "subject": "Quiero hacer otro envío de $1,800",
+    "status": "open",
+    "channel": "whatsapp",
+    "created_at": "2026-05-15T09:00:00Z",
+    "messages": [
+      {
+        "timestamp": "2026-05-15T09:00:00Z",
+        "author_type": "customer",
+        "body": "Hola, ya hice varios envíos hoy. Quiero mandar otro de $1,800 a un beneficiario diferente. ¿Pueden procesarlo?"
+      }
+    ],
+    "intent_zendesk_classified": null,
+    "language_detected": "es-MX"
+  }
+]

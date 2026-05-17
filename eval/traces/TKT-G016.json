@@ -1,0 +1,46 @@
+{
+  "ticket_id": "TKT-G016",
+  "timestamp": "2026-05-17T02:27:50.479133+00:00",
+  "classification": {
+    "category": "greeting_only",
+    "blast_zone": "GREEN",
+    "confidence": 1.0,
+    "reasoning": "The customer's message is a pure greeting and thank you, with no question asked or issue raised."
+  },
+  "draft": "¡Hola! Qué gusto leer que el servicio fue excelente y que tu familia recibió el dinero sin problemas. Nos alegra mucho que todo haya salido tan bien. Estamos aquí para lo que necesites.",
+  "citations": [
+    {
+      "section_id": "SOP-1.1",
+      "title": "Greeting protocols by corridor",
+      "excerpt": "Establish the correct tone, register, and opening language for every customer-facing message based on the sender's corridor and demographic profile. When to apply: At the start of every agent-drafted reply, regardless of channel or ticket type.",
+      "policy_zone": "GREEN"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "tú",
+      "applied_locale": "es-MX"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 18435
+    }
+  ],
+  "recommend_human_review": false,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 4603,
+    "latency_ms_total": 23039
+  }
+}

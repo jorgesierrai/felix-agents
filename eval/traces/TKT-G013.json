@@ -1,0 +1,52 @@
+{
+  "ticket_id": "TKT-G013",
+  "timestamp": "2026-05-17T02:26:40.786495+00:00",
+  "classification": {
+    "category": "refund_under_200",
+    "blast_zone": "GREEN",
+    "confidence": 0.95,
+    "reasoning": "Customer explicitly requests a refund for a duplicate charge of $50, which is under $200."
+  },
+  "draft": "Estimado/a cliente,\n\nEntiendo su preocupación por el cargo duplicado de $50. Le confirmo que la transacción con ID TX-G013, que corresponde al cargo duplicado que nos menciona, ha sido devuelta. Esto significa que el reembolso ya ha sido procesado.\n\nSi tiene alguna otra pregunta o necesita más detalles, no dude en consultarnos.",
+  "citations": [
+    {
+      "section_id": "SOP-4.1",
+      "title": "Refund handling — under $200",
+      "excerpt": "Authorize agents to initiate and communicate a refund for eligible transactions under $200 without supervisor approval, while maintaining compliance documentation and setting accurate customer expectations.",
+      "policy_zone": "GREEN"
+    },
+    {
+      "section_id": "SOP-4.5",
+      "title": "Duplicate charge resolution",
+      "excerpt": "Handle cases where a customer was charged twice for the same transaction due to a system error, network timeout, or double-tap on the confirmation button.",
+      "policy_zone": "GREEN"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "usted",
+      "applied_locale": "es-MX"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 28996
+    }
+  ],
+  "recommend_human_review": false,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 3133,
+    "latency_ms_total": 32129
+  }
+}

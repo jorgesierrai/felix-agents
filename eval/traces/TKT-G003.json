@@ -1,0 +1,46 @@
+{
+  "ticket_id": "TKT-G003",
+  "timestamp": "2026-05-17T02:22:32.512540+00:00",
+  "classification": {
+    "category": "status_inquiry",
+    "blast_zone": "GREEN",
+    "confidence": 0.95,
+    "reasoning": "The customer is asking to confirm if the money sent has already arrived, which is a direct status inquiry."
+  },
+  "draft": "¡Hola! Te confirmo que la transacción TX-G003 ya se completó exitosamente. La plata que enviaste ayer ya llegó a su destino. ¿Hay algo más en lo que pueda ayudarte?",
+  "citations": [
+    {
+      "section_id": "SOP-2.1",
+      "title": "Transaction status — standard timeline",
+      "excerpt": "Give agents a clear, consistent answer for \"where is my money?\" inquiries by mapping the transaction state and elapsed time to an appropriate customer-facing explanation and expected resolution.",
+      "policy_zone": "GREEN"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "tú",
+      "applied_locale": "es-419"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 18074
+    }
+  ],
+  "recommend_human_review": false,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 2666,
+    "latency_ms_total": 20740
+  }
+}

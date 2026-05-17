@@ -1,0 +1,122 @@
+[
+  {
+    "customer_id": "CUST-001",
+    "full_name_masked": "Eduardo G.",
+    "corridor_primary": "US-MX",
+    "age_bucket": "35-50",
+    "tenure_days": 412,
+    "transaction_count_90d": 18,
+    "transaction_volume_usd_90d": 4250.00,
+    "kyc_status": "verified",
+    "preferred_language": "es-MX",
+    "formality_preference": "usted"
+  },
+  {
+    "customer_id": "CUST-002",
+    "full_name_masked": "Ana L.",
+    "corridor_primary": "US-GT",
+    "age_bucket": "26-34",
+    "tenure_days": 180,
+    "transaction_count_90d": 7,
+    "transaction_volume_usd_90d": 980.00,
+    "kyc_status": "verified",
+    "preferred_language": "es-GT",
+    "formality_preference": "usted"
+  },
+  {
+    "customer_id": "CUST-003",
+    "full_name_masked": "Carlos M.",
+    "corridor_primary": "US-CO",
+    "age_bucket": "26-34",
+    "tenure_days": 95,
+    "transaction_count_90d": 5,
+    "transaction_volume_usd_90d": 620.00,
+    "kyc_status": "verified",
+    "preferred_language": "es-CO",
+    "formality_preference": "tú"
+  },
+  {
+    "customer_id": "CUST-004",
+    "full_name_masked": "Miguel R.",
+    "corridor_primary": "US-MX",
+    "age_bucket": "18-25",
+    "tenure_days": 42,
+    "transaction_count_90d": 3,
+    "transaction_volume_usd_90d": 310.00,
+    "kyc_status": "verified",
+    "preferred_language": "es-MX",
+    "formality_preference": "tú"
+  },
+  {
+    "customer_id": "CUST-005",
+    "full_name_masked": "Patricia V.",
+    "corridor_primary": "US-CO",
+    "age_bucket": "35-50",
+    "tenure_days": 267,
+    "transaction_count_90d": 11,
+    "transaction_volume_usd_90d": 1850.00,
+    "kyc_status": "verified",
+    "preferred_language": "es-CO",
+    "formality_preference": "tú"
+  },
+  {
+    "customer_id": "CUST-006",
+    "full_name_masked": "Roberto S.",
+    "corridor_primary": "US-BR",
+    "age_bucket": "35-50",
+    "tenure_days": 321,
+    "transaction_count_90d": 9,
+    "transaction_volume_usd_90d": 2100.00,
+    "kyc_status": "verified",
+    "preferred_language": "pt-BR",
+    "formality_preference": null
+  },
+  {
+    "customer_id": "CUST-007",
+    "full_name_masked": "Josefina H.",
+    "corridor_primary": "US-MX",
+    "age_bucket": "51-65",
+    "tenure_days": 730,
+    "transaction_count_90d": 22,
+    "transaction_volume_usd_90d": 6400.00,
+    "kyc_status": "verified",
+    "preferred_language": "es-MX",
+    "formality_preference": "usted"
+  },
+  {
+    "customer_id": "CUST-008",
+    "full_name_masked": "David T.",
+    "corridor_primary": "US-HN",
+    "age_bucket": "26-34",
+    "tenure_days": 155,
+    "transaction_count_90d": 6,
+    "transaction_volume_usd_90d": 790.00,
+    "kyc_status": "verified",
+    "preferred_language": "es-HN",
+    "formality_preference": "usted"
+  },
+  {
+    "customer_id": "CUST-009",
+    "full_name_masked": "Luisa F.",
+    "corridor_primary": "US-SV",
+    "age_bucket": "26-34",
+    "tenure_days": 88,
+    "transaction_count_90d": 4,
+    "transaction_volume_usd_90d": 520.00,
+    "kyc_status": "pending",
+    "preferred_language": "es-SV",
+    "formality_preference": "usted"
+  },
+  {
+    "customer_id": "CUST-010",
+    "full_name_masked": "Marco A.",
+    "corridor_primary": "US-MX",
+    "age_bucket": "35-50",
+    "tenure_days": 512,
+    "transaction_count_90d": 31,
+    "transaction_volume_usd_90d": 8900.00,
+    "kyc_status": "verified",
+    "preferred_language": "es-MX",
+    "formality_preference": "usted"
+  }
+]

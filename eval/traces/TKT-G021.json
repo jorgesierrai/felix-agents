@@ -1,0 +1,52 @@
+{
+  "ticket_id": "TKT-G021",
+  "timestamp": "2026-05-17T02:29:51.811527+00:00",
+  "classification": {
+    "category": "corridor_operational",
+    "blast_zone": "YELLOW",
+    "confidence": 0.95,
+    "reasoning": "Customer asks if there is a problem with partners in Honduras regarding a held transfer, indicating a potential corridor operational issue."
+  },
+  "draft": "Estimado David T.,\n\nBuenas tardes. Entiendo su preocupación sobre el envío que realizó esta mañana a Honduras y que aún aparece retenido.\n\nLe confirmo que su transacción (TX-G021) está en espera debido a un inconveniente técnico con nuestro socio, Banco Atlántida, en Honduras. Estamos trabajando activamente para resolver esta situación lo antes posible y así permitir que su beneficiario pueda retirar los fondos.\n\nLe notificaremos de inmediato en cuanto tengamos una actualización. Agradecemos mucho su paciencia y comprensión.",
+  "citations": [
+    {
+      "section_id": "SOP-2.2",
+      "title": "Stuck transactions — partner timeout",
+      "excerpt": "Provide the right script when a transaction is PENDING beyond the standard window due to partner-side delays or technical issues — without assigning fault or making promises Felix Pago cannot keep. When to apply: - on_hold_reason = \"partner_outage\" in the Ledger record.",
+      "policy_zone": "GREEN"
+    },
+    {
+      "section_id": "SOP-8.4",
+      "title": "US-HN corridor — operations and specifics",
+      "excerpt": "Provide corridor-specific detail for US→Honduras, the smallest volume but highest average transaction-size corridor in the Felix Pago portfolio, serving Honduran nationals with specific cultural and regulatory considerations. Channels: cash_pickup only (Banco Atlántida, BAC Honduras).",
+      "policy_zone": "GREEN"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "usted",
+      "applied_locale": "es-419"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 20911
+    }
+  ],
+  "recommend_human_review": true,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 3587,
+    "latency_ms_total": 24499
+  }
+}

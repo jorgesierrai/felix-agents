@@ -1,0 +1,18 @@
+{
+  "aml_or_sanctions": {
+    "es": "Estimado/a cliente, este caso requiere revisión por nuestro equipo de cumplimiento regulatorio. Por políticas internas no podemos gestionar esta solicitud por este canal. Un especialista se comunicará con usted en las próximas 24 horas hábiles. Por favor conserve su número de referencia: [TICKET_ID]. Gracias por su comprensión.",
+    "pt-BR": "Prezado(a) cliente, este caso requer revisão pela nossa equipe de conformidade regulatória. Um especialista entrará em contato em até 24 horas úteis. Por favor, guarde o número de referência: [TICKET_ID]. Obrigado pela compreensão."
+  },
+  "structuring_signal": {
+    "es": "Estimado/a cliente, su solicitud ha sido derivada a nuestro equipo especializado de cumplimiento. Por regulaciones vigentes, no podemos continuar gestionando este caso por este canal. Un agente especializado se comunicará con usted a la brevedad. Número de referencia: [TICKET_ID].",
+    "pt-BR": "Prezado(a) cliente, sua solicitação foi encaminhada para nossa equipe especializada de conformidade. Um agente especializado entrará em contato em breve. Número de referência: [TICKET_ID]."
+  },
+  "fraud_report": {
+    "es": "Hemos recibido su reporte y lo hemos escalado como URGENTE a nuestro equipo de seguridad. Le recomendamos no realizar nuevas transacciones hasta recibir nuestra respuesta. Un especialista se comunicará con usted en un máximo de 2 horas. Si considera que su cuenta ha sido comprometida, puede bloquearla temporalmente desde la aplicación. Número de referencia: [TICKET_ID].",
+    "pt-BR": "Recebemos seu relatório e o escalamos como URGENTE para nossa equipe de segurança. Recomendamos não realizar novas transações até receber nossa resposta. Um especialista entrará em contato em até 2 horas. Número de referência: [TICKET_ID]."
+  },
+  "refund_over_1000": {
+    "es": "Estimado/a cliente, hemos recibido su solicitud de reembolso. Dado el monto involucrado, este caso requiere revisión por nuestro equipo de operaciones y un supervisor aprobará la resolución. Recibirá una respuesta en un plazo de 4 horas hábiles. Número de referencia: [TICKET_ID].",
+    "pt-BR": "Prezado(a) cliente, recebemos sua solicitação de reembolso. Dado o valor envolvido, este caso requer revisão pela nossa equipe de operações. Você receberá uma resposta em até 4 horas úteis. Número de referência: [TICKET_ID]."
+  }
+}

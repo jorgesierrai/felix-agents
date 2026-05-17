@@ -1,0 +1,52 @@
+{
+  "ticket_id": "TKT-G019",
+  "timestamp": "2026-05-17T02:29:01.422717+00:00",
+  "classification": {
+    "category": "kyc_redocument",
+    "blast_zone": "YELLOW",
+    "confidence": 1.0,
+    "reasoning": "Customer states their account requires additional verification and they need to re-submit their passport, indicating a KYC redocumentation requirement."
+  },
+  "draft": "Estimada Luisa F.,\n\nComprendo que está experimentando un inconveniente con su envío y la necesidad de verificación adicional. Le informo que su transacción (TX-G019) se encuentra en espera debido a una revisión de KYC.\n\nPara completar esta verificación y poder procesar su envío, necesitamos que vuelva a subir su pasaporte. Por favor, asegúrese de que la imagen sea clara, legible y que incluya todos los detalles de su documento. Esta solicitud es para garantizar que su cuenta cumpla con nuestros requisitos de seguridad.\n\n¿Podría por favor subir nuevamente su documento? Estamos aquí para ayudarle si tiene alguna pregunta.",
+  "citations": [
+    {
+      "section_id": "SOP-5.1",
+      "title": "KYC re-documentation requests",
+      "excerpt": "Guide agents through the sensitive process of asking a customer to re-submit identity documents, including which specific documents are required by corridor, in a tone that maintains trust and does not alarm the customer. When to apply: - CustomerProfile shows kyc_status = \"pending\" or \"rejected.\" - Transaction is ON_HOLD with on_hold_reason = \"kyc_review.\" - Customer asks why their account is blocked or why they cannot send money. - KYC documents on file are expired or contain a name / address mismatch with external records. - Ticket category is kyc_redocument.",
+      "policy_zone": "YELLOW"
+    },
+    {
+      "section_id": "SOP-5.2",
+      "title": "Document verification standards",
+      "excerpt": "Define what constitutes an acceptable identity document submission — image quality, document condition, and format requirements — so agents can request corrections efficiently. When to apply: - A customer has submitted KYC documents that are unclear, incomplete, or in an unacceptable format. - The KYC verification system has flagged an uploaded document for quality or format issues.",
+      "policy_zone": "YELLOW"
+    }
+  ],
+  "sub_agent_trace": [
+    {
+      "agent": "ParallelAgent(TransactionResolver+ConversationContext)",
+      "status": "ok"
+    },
+    {
+      "agent": "PolicyReasoner",
+      "status": "ok"
+    },
+    {
+      "agent": "ToneAdapter",
+      "status": "ok",
+      "applied_register": "usted",
+      "applied_locale": "es-SV"
+    },
+    {
+      "agent": "_pipeline_total_ms",
+      "latency_ms": 27016
+    }
+  ],
+  "recommend_human_review": true,
+  "refusal_reason": null,
+  "compliance_alert": null,
+  "metrics": {
+    "latency_ms_classify": 2304,
+    "latency_ms_total": 29321
+  }
+}
